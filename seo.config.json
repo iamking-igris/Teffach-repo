@@ -1,0 +1,8 @@
+{
+  "siteUrl": "",
+  "ogImage": "assets/og/teffach-share.png",
+  "twitterSite": "",
+  "sameAs": [],
+  "_notes": "Set siteUrl to the confirmed production origin (https, no trailing slash), e.g. https://example.com. ogImage is a path like assets/og/teffach-share.jpg (1200x630). sameAs lists only verified official profile URLs. Then run: node tools/build-seo.js",
+  "logo": "assets/logos/teffach-logo.png"
+}

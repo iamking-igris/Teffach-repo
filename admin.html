@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <title>Admin — TEFFACH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body data-page="admin">
+
+<!-- LOGIN -->
+<section class="ad-login" id="ad-login">
+  <form class="ad-login-card" id="ad-login-form" autocomplete="on">
+    <div class="logo-mark">TF</div>
+    <h1>Admin</h1>
+    <p class="small">Product management for TEFFACH.</p>
+    <label class="ad-field"><span>Email</span><input type="email" id="ad-email" autocomplete="username" required></label>
+    <label class="ad-field"><span>Password</span><input type="password" id="ad-password" autocomplete="current-password" required></label>
+    <p class="ad-error" id="ad-login-error" role="alert"></p>
+    <button class="btn btn-primary btn-full" type="submit">Sign in</button>
+    <a class="text-link" href="index.html">Back to site</a>
+  </form>
+</section>
+
+<!-- DASHBOARD -->
+<div class="ad-app" id="ad-app" hidden>
+  <header class="ad-bar">
+    <div class="ad-bar-left"><span class="logo-mark"><img src="assets/logos/teffach-logo.png" alt="" width="40" height="48"></span><strong>Products</strong><span class="ad-source" id="ad-source"></span></div>
+    <div class="ad-bar-right">
+      <button class="btn btn-primary" type="button" id="ad-new">+ Add product</button>
+      <button class="btn btn-secondary" type="button" id="ad-logout">Sign out</button>
+    </div>
+  </header>
+
+  <div class="ad-actions">
+    <button class="btn btn-primary" type="button" id="ad-export">Export products</button>
+    <button class="btn btn-secondary" type="button" id="ad-copy">Copy code</button>
+    <button class="btn btn-secondary" type="button" id="ad-reset">Discard edits</button>
+  </div>
+
+  <div class="ad-notice" id="ad-notice" hidden></div>
+
+  <main class="ad-main">
+    <div class="ad-tools">
+      <input type="search" id="ad-search" placeholder="Search products…">
+      <span class="small" id="ad-count"></span>
+    </div>
+    <div class="ad-list" id="ad-list"></div>
+  </main>
+</div>
+
+<!-- EDITOR -->
+<div class="ad-modal" id="ad-modal" aria-hidden="true">
+  <div class="ad-modal-backdrop" data-ad-close></div>
+  <form class="ad-editor" id="ad-form" role="dialog" aria-modal="true" aria-labelledby="ad-form-title">
+    <div class="ad-editor-head">
+      <h2 id="ad-form-title">Add product</h2>
+      <button type="button" class="ad-x" data-ad-close aria-label="Close">×</button>
+    </div>
+    <div class="ad-editor-body">
+      <div class="ad-grid">
+        <label class="ad-field"><span>Name</span><input id="f-name" required></label>
+        <label class="ad-field"><span>Price (₦)</span><input id="f-price" type="number" min="0" step="1" required></label>
+        <label class="ad-field"><span>Category</span>
+          <select id="f-category">
+            <option value="neckties">Neckwear</option>
+            <option value="socks">Socks</option>
+            <option value="clothing">Essentials</option>
+            <option value="accessories">Accessories</option>
+            <option value="merchandise">Merchandise</option>
+          </select>
+        </label>
+        <label class="ad-field"><span>Product ID <em>(auto if empty)</em></span><input id="f-id" placeholder="tf-nt-010"></label>
+      </div>
+
+      <label class="ad-field"><span>Short description</span><input id="f-short"></label>
+      <label class="ad-field"><span>Full description</span><textarea id="f-desc" rows="4"></textarea></label>
+
+      <div class="ad-field">
+        <span>Images <em>(first one is the main photo)</em></span>
+        <div class="ad-images" id="f-images"></div>
+        <div class="ad-row">
+          <input id="f-img-url" type="text" placeholder="Image link or path, e.g. assets/images/products/tie.jpg">
+          <button type="button" class="btn btn-secondary" id="f-img-add">Add link</button>
+        </div>
+        <div class="ad-row">
+          <label class="btn btn-secondary ad-file">Upload from phone<input type="file" id="f-img-file" accept="image/*" multiple hidden></label>
+          <span class="small" id="f-img-note"></span>
+        </div>
+      </div>
+
+      <div class="ad-field">
+        <span>Colours</span>
+        <div class="ad-colors" id="f-colors"></div>
+        <div class="ad-row">
+          <input id="f-color-name" placeholder="Colour name (e.g. Midnight)">
+          <input id="f-color-value" type="color" value="#151417" aria-label="Colour">
+          <button type="button" class="btn btn-secondary" id="f-color-add">Add</button>
+        </div>
+      </div>
+
+      <div class="ad-field">
+        <span>Sizes</span>
+        <div class="ad-chips" id="f-sizes"></div>
+        <div class="ad-row">
+          <input id="f-size-input" placeholder="Size (e.g. M, XL, One Size)">
+          <button type="button" class="btn btn-secondary" id="f-size-add">Add</button>
+        </div>
+      </div>
+
+      <label class="ad-field"><span>Tags <em>(comma separated, helps search)</em></span><input id="f-tags" placeholder="silk, formal, necktie"></label>
+
+      <div class="ad-toggles">
+        <label><input type="checkbox" id="f-stock" checked> Available</label>
+        <label><input type="checkbox" id="f-new"> New arrival</label>
+        <label><input type="checkbox" id="f-featured"> Featured on homepage</label>
+      </div>
+      <p class="ad-error" id="ad-form-error" role="alert"></p>
+    </div>
+    <div class="ad-editor-foot">
+      <button type="button" class="btn btn-secondary" data-ad-close>Cancel</button>
+      <button type="submit" class="btn btn-primary" id="ad-save">Save product</button>
+    </div>
+  </form>
+</div>
+
+<div class="toast-container" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/products-data.js"></script>
+<script src="js/products.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

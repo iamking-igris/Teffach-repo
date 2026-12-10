@@ -1,0 +1,335 @@
+/**
+ * TEFFACH — Product data (the file you swap).
+ * --------------------------------------------------------------------------
+ * This file IS your catalogue. Edit products in admin.html, tap "Export products",
+ * and replace this file (js/products-data.js) with the downloaded one, then deploy.
+ * Do not rename it. Keep the first line below as is.
+ */
+window.TEFFACH = window.TEFFACH || {};
+window.TEFFACH.productData = [
+  {
+    "id": "tf-cl-101",
+    "name": "TEFFACH Crown Logo Tee — Black",
+    "slug": "teffach-crown-logo-tee-black",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 10000,
+    "currency": "NGN",
+    "description": "A black short-sleeve tee carrying the TEFFACH crown TF monogram and “Fashion & Lifestyle” mark in white on the chest. Clean, confident and made to be worn every day. Wear Your Identity.",
+    "shortDescription": "Black tee with the TEFFACH crown logo on the chest.",
+    "images": [
+      "assets/images/products/teffach-black-crown-logo-tshirt.webp"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "value": "#111111"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": true,
+    "tags": [
+      "tee",
+      "logo",
+      "black",
+      "clothing"
+    ]
+  },
+  {
+    "id": "tf-sk-101",
+    "name": "TEFFACH Striped Crew Socks — Black",
+    "slug": "teffach-striped-crew-socks-black",
+    "category": "socks",
+    "categoryLabel": "Socks",
+    "price": 8000,
+    "currency": "NGN",
+    "description": "Black crew socks with two white stripes at the cuff and the TEFFACH crown monogram embroidered on the ankle. A small detail that carries your identity from head to toe.",
+    "shortDescription": "Black crew socks with white stripes and the TEFFACH logo.",
+    "images": [
+      "assets/images/products/teffach-black-striped-crew-socks.webp"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "value": "#111111"
+      },
+      {
+        "name": "White stripe",
+        "value": "#ffffff"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "socks",
+      "crew",
+      "logo",
+      "black"
+    ]
+  },
+  {
+    "id": "tf-nt-101",
+    "name": "TEFFACH Necktie Gift Box — Black",
+    "slug": "teffach-necktie-gift-box-black",
+    "category": "neckties",
+    "categoryLabel": "Neckwear",
+    "price": 14000,
+    "currency": "NGN",
+    "description": "A black necktie finished with silver-tone cross and floral pin details, presented in a black TEFFACH gift box with a matching hang tag. Be Unique. Be TEFFACH.",
+    "shortDescription": "Black necktie with silver pin details, in a TEFFACH gift box.",
+    "images": [
+      "assets/images/products/teffach-black-necktie-gift-box.webp"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "value": "#111111"
+      },
+      {
+        "name": "Silver",
+        "value": "#c0c0c0"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": true,
+    "tags": [
+      "necktie",
+      "gift box",
+      "silver",
+      "black"
+    ]
+  },
+  {
+    "id": "tf-nt-102",
+    "name": "TEFFACH Necktie Gift Box — Burgundy",
+    "slug": "teffach-necktie-gift-box-burgundy",
+    "category": "neckties",
+    "categoryLabel": "Neckwear",
+    "price": 14000,
+    "currency": "NGN",
+    "description": "A rich burgundy necktie finished with silver-tone cross and floral pin details, presented in a black TEFFACH gift box with a matching hang tag. A distinctive piece for celebrations and statement dressing.",
+    "shortDescription": "Burgundy necktie with silver pin details, in a TEFFACH gift box.",
+    "images": [
+      "assets/images/products/teffach-burgundy-necktie-gift-box.webp"
+    ],
+    "colors": [
+      {
+        "name": "Burgundy",
+        "value": "#6d1020"
+      },
+      {
+        "name": "Silver",
+        "value": "#c0c0c0"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "necktie",
+      "gift box",
+      "burgundy",
+      "silver"
+    ]
+  },
+  {
+    "id": "tf-cl-102",
+    "name": "TEFFACH Gold Crown Statement Tee — Black",
+    "slug": "teffach-gold-crown-statement-tee-black",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 10000,
+    "currency": "NGN",
+    "description": "An oversized black tee with the TEFFACH crown monogram in gold on the chest, a gold brushstroke graphic at the side and a QR-code and TEFFACH mark on the sleeve. Built to stand out.",
+    "shortDescription": "Oversized black tee with a gold crown logo and gold graphic detail.",
+    "images": [
+      "assets/images/products/teffach-black-gold-crown-tshirt.webp"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "value": "#111111"
+      },
+      {
+        "name": "Gold",
+        "value": "#d4a72c"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": true,
+    "tags": [
+      "tee",
+      "gold",
+      "statement",
+      "clothing"
+    ]
+  },
+  {
+    "id": "tf-cl-103",
+    "name": "TEFFACH Zip Hoodie & Cargo Set — Black",
+    "slug": "teffach-zip-hoodie-and-cargo-set-black",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 50000,
+    "currency": "NGN",
+    "description": "A matching black set of a zip-up hoodie and multi-pocket cargo pants, each marked with the TEFFACH crown logo in white. Relaxed, practical and unmistakably TEFFACH.",
+    "shortDescription": "Black zip hoodie and cargo pants, matched as a set.",
+    "images": [
+      "assets/images/products/teffach-black-zip-hoodie-cargo-set.webp"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "value": "#111111"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": true,
+    "tags": [
+      "hoodie",
+      "cargo",
+      "set",
+      "black",
+      "clothing"
+    ]
+  },
+  {
+    "id": "tf-cl-104",
+    "name": "TEFFACH White Jacket & Cargo Set",
+    "slug": "teffach-white-jacket-and-cargo-set",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 50000,
+    "currency": "NGN",
+    "description": "A matching white set of a button-up jacket and multi-pocket cargo pants, each marked with the TEFFACH crown logo in black. Clean lines and a confident, contemporary look.",
+    "shortDescription": "White button jacket and cargo pants, matched as a set.",
+    "images": [
+      "assets/images/products/teffach-white-jacket-cargo-set.webp"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "value": "#f6f4ef"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "jacket",
+      "cargo",
+      "set",
+      "white",
+      "clothing"
+    ]
+  },
+  {
+    "id": "tf-cl-105",
+    "name": "TEFFACH Embroidered Jacket — Brown",
+    "slug": "teffach-embroidered-jacket-brown",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 30000,
+    "currency": "NGN",
+    "description": "A brown button-up jacket with side pockets and a cream TEFFACH crown TF monogram embroidered on the chest. A refined layer with a quiet signature.",
+    "shortDescription": "Brown button jacket with a tonal TEFFACH crown embroidery.",
+    "images": [
+      "assets/images/products/teffach-brown-embroidered-jacket.webp"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "value": "#4a2e22"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "jacket",
+      "embroidered",
+      "brown",
+      "clothing"
+    ]
+  },
+  {
+    "id": "tf-ac-101",
+    "name": "TEFFACH Gold Crown Cap — Black",
+    "slug": "teffach-gold-crown-cap-black",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "price": 8000,
+    "currency": "NGN",
+    "description": "A black baseball-style cap with a raised gold crown TF monogram on the front, gold embroidery on the side and a gold edge under the peak. A bold finishing piece.",
+    "shortDescription": "Black cap with a raised gold crown TF embroidery.",
+    "images": [
+      "assets/images/products/teffach-black-gold-crown-cap.webp"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "value": "#111111"
+      },
+      {
+        "name": "Gold",
+        "value": "#d4a72c"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "cap",
+      "gold",
+      "accessories",
+      "black"
+    ]
+  }
+];

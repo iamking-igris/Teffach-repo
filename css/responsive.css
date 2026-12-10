@@ -1,0 +1,81 @@
+
+/* ==========================================================================
+   TEFFACH V2 — Responsive
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+  .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .philosophy-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .social-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 980px) {
+  :root { --container: min(100% - 32px, 1440px); --header-height: 72px; }
+  .nav-desktop { display: none; }
+  .menu-toggle { display: inline-grid; }
+  .header-inner { gap: .8rem; grid-template-columns: 1fr auto; }
+  .header-actions { justify-self: end; }
+  .logo-text { display: none; }
+  .hero-grid, .intro-grid, .campaign-grid, .story-grid, .contact-grid, .cart-layout, .checkout-layout, .faq-grid { grid-template-columns: 1fr; }
+  .hero { min-height: auto; }
+  .hero-grid { min-height: auto; padding-top: 2.5rem; }
+  .hero-media { height: auto; min-height: 540px; margin-inline: -4px; }
+  .hero-main-image { inset: 0 0 16% 10%; }
+  .hero-secondary-image { width: 42%; }
+  .hero-card { top: 7%; right: 3%; }
+  .section-header { align-items: start; flex-direction: column; }
+  .collections-grid { grid-template-columns: 1fr; }
+  .collection-card { min-height: 420px; }
+  .campaign-content { min-height: 480px; }
+  .product-layout { grid-template-columns: 1fr; }
+  .product-gallery, .summary-card, .checkout-summary, .faq-nav { position: static; }
+  .newsletter-grid { grid-template-columns: 1fr; }
+  .shop-toolbar { grid-template-columns: 1fr; align-items: stretch; }
+  .filter-pills { order: 3; }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 14px; }
+  h1 { font-size: clamp(3.4rem, 18vw, 6.4rem); }
+  h2 { font-size: clamp(2.4rem, 12vw, 4.2rem); }
+  .page-hero { padding-top: 3rem; }
+  .hero-meta { flex-wrap: wrap; }
+  .hero-media { min-height: 470px; }
+  .hero-main-image { inset: 0 0 24% 0; }
+  .hero-secondary-image { left: 4%; bottom: 3%; width: 48%; border-width: .45rem; }
+  .hero-card { width: 52%; right: 0; top: 4%; }
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
+  .product-info { padding-top: .75rem; }
+  .product-name { font-size: .84rem; }
+  .values-grid, .quality-grid { grid-template-columns: 1fr; }
+  .philosophy-grid { grid-template-columns: 1fr; }
+  .social-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .form-grid, .newsletter-form { grid-template-columns: 1fr; }
+  .cart-actions { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; }
+  .search-input, .search-close { min-height: 4rem; height: 4rem; }
+  .search-result-item { grid-template-columns: 3.5rem 1fr; }
+  .search-result-image { width: 3.5rem; height: 4.3rem; }
+  .search-result-price { grid-column: 2; }
+  .cart-item, .cart-page-item, .checkout-item { grid-template-columns: 4.5rem 1fr; }
+  .cart-item-image, .cart-page-item-image, .checkout-item-image { width: 4.5rem; height: 5.8rem; }
+  .product-gallery-thumbs { grid-template-columns: repeat(4, 1fr); }
+  .meta-row { grid-template-columns: 1fr; gap: .2rem; }
+}
+
+@media (max-width: 430px) {
+  :root { --container: calc(100% - 24px); }
+  .header-icon { width: 2.35rem; height: 2.35rem; }
+  .logo-mark { width: 2.25rem; height: 2.25rem; }
+  .hero-actions .btn { width: 100%; }
+  .hero-media { min-height: 430px; }
+  .hero-card { padding: .75rem; }
+  .hero-card strong { font-size: 1.45rem; }
+  .filter-pill { flex: 1 1 calc(50% - .45rem); }
+  .product-grid { gap: .7rem; }
+  .product-price { font-size: .8rem; }
+  .social-grid { gap: .45rem; }
+  .campaign-list { grid-template-columns: 1fr; }
+}

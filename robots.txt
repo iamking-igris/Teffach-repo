@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Add the Sitemap line by setting siteUrl in seo.config.json and re-running tools/build-seo.js
