@@ -547,5 +547,51 @@ window.TEFFACH.productData = [
       "black",
       "logo"
     ]
+  },
+  {
+    "id": "tf-hw-102",
+    "name": "TEFFACH Crown Fit",
+    "slug": "teffach-crown-fit",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "price": 5000,
+    "currency": "NGN",
+    "description": "A close-fitting skull cap in smooth jersey, made to sit clean on its own or under a hood. The TEFFACH crown TF monogram is embroidered at the cuff. Choose navy with a white logo, grey with gold, black with red, or black with white. One size. Wash cold and lay flat to dry. Wear Your Identity.",
+    "shortDescription": "Fitted jersey skull cap with the TEFFACH crown logo.",
+    "images": [
+      "assets/images/products/teffach-crown-fit.webp"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "value": "#24365f"
+      },
+      {
+        "name": "Grey",
+        "value": "#8a847c"
+      },
+      {
+        "name": "Black, red logo",
+        "value": "#111111"
+      },
+      {
+        "name": "Black, white logo",
+        "value": "#2a2a2a"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "skull cap",
+      "crown fit",
+      "headwear",
+      "fitted",
+      "accessories",
+      "logo"
+    ]
   }
 ];
