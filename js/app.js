@@ -326,13 +326,37 @@ const QuickView = {
   state: { color: "", size: "", qty: 1 },
   lastFocus: null,
 
+  productFromLink(link) {
+    const products = window.TEFFACH?.products;
+    if (!products) return null;
+    let url;
+    try {
+      url = new URL(link.href, window.location.href);
+    } catch (e) {
+      return null;
+    }
+    const id = url.searchParams.get("id");
+    if (id) {
+      const byId = products.getById(id);
+      if (byId) return byId;
+    }
+    const parts = url.pathname.split("/").filter(Boolean);
+    const index = parts.lastIndexOf("products");
+    const slug = index >= 0 ? decodeURIComponent(parts[index + 1] || "") : "";
+    if (slug && slug !== "index.html") {
+      const bySlug = products.getBySlug(slug);
+      if (bySlug) return bySlug;
+    }
+    return null;
+  },
+
   init() {
     document.addEventListener("click", (event) => {
       if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const link = event.target.closest("a.product-card-link, a.search-result-item");
       if (!link) return;
-      const id = new URL(link.href, window.location.href).searchParams.get("id");
-      if (id && this.open(id)) event.preventDefault();
+      const product = this.productFromLink(link);
+      if (product && this.open(product.id)) event.preventDefault();
     });
   },
 
