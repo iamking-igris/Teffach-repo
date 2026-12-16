@@ -482,17 +482,17 @@ window.TEFFACH.productData = [
     "slug": "teffach-crown-sweatshirt-mustard",
     "category": "clothing",
     "categoryLabel": "Essentials",
-    "price": 15000,
+    "price": 12000,
     "currency": "NGN",
-    "description": "A mustard crewneck sweatshirt with the TEFFACH crown TF monogram and name embroidered in gold on the chest. Soft, structured and made to be worn every day. Wear Your Identity.",
-    "shortDescription": "Mustard crewneck with gold TEFFACH crown embroidery.",
+    "description": "A warm mustard crewneck in soft cotton-blend fleece, with a ribbed collar, cuffs and hem. The TEFFACH crown TF monogram and name are embroidered in gold on the left chest. Made for every day. Wash cold, and lay flat to dry. Wear Your Identity.",
+    "shortDescription": "Mustard fleece crewneck with gold TEFFACH crown embroidery on the chest.",
     "images": [
       "assets/images/products/teffach-crown-sweatshirt-mustard.webp"
     ],
     "colors": [
       {
         "name": "Mustard",
-        "value": "#c67c3a"
+        "value": "#c46204"
       }
     ],
     "sizes": [
@@ -507,7 +507,10 @@ window.TEFFACH.productData = [
     "tags": [
       "sweatshirt",
       "crewneck",
+      "fleece",
       "mustard",
+      "gold",
+      "embroidery",
       "clothing",
       "logo"
     ]
