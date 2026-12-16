@@ -593,5 +593,214 @@ window.TEFFACH.productData = [
       "accessories",
       "logo"
     ]
+  },
+  {
+    "id": "tf-cl-106",
+    "name": "TEFFACH Frostclaw — Sky Blue & Navy",
+    "slug": "teffach-frostclaw-sky-blue-navy",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 40000,
+    "currency": "NGN",
+    "description": "A fleece-lined tracksuit: a sky blue zip hoodie with a sherpa lining, and navy wide-leg sweatpants. The TEFFACH crown TF monogram sits in navy on the chest and in white on the thigh. Relaxed, warm, and made to be worn as a set. Wash cold and lay flat to dry. Wear Your Identity.",
+    "shortDescription": "Sky blue sherpa zip hoodie with navy wide-leg sweatpants.",
+    "images": [
+      "assets/images/products/teffach-frostclaw-sky-blue-navy.webp"
+    ],
+    "colors": [
+      {
+        "name": "Sky Blue",
+        "value": "#9fd4f2"
+      },
+      {
+        "name": "Navy",
+        "value": "#1a2a4a"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "frostclaw",
+      "tracksuit",
+      "fleece",
+      "hoodie",
+      "set",
+      "clothing"
+    ]
+  },
+  {
+    "id": "tf-cl-107",
+    "name": "TEFFACH Frostclaw — Burgundy & Navy",
+    "slug": "teffach-frostclaw-burgundy-navy",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 40000,
+    "currency": "NGN",
+    "description": "A fleece-lined tracksuit: a burgundy pullover hoodie and navy wide-leg sweatpants. The TEFFACH crown and name are embroidered in gold on the chest and the thigh. Soft inside, clean outside. Wash cold and lay flat to dry. Wear Your Identity.",
+    "shortDescription": "Burgundy fleece hoodie with navy wide-leg sweatpants.",
+    "images": [
+      "assets/images/products/teffach-frostclaw-burgundy-navy.webp"
+    ],
+    "colors": [
+      {
+        "name": "Burgundy",
+        "value": "#8b2438"
+      },
+      {
+        "name": "Navy",
+        "value": "#1a2a4a"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "frostclaw",
+      "tracksuit",
+      "fleece",
+      "hoodie",
+      "burgundy",
+      "set",
+      "clothing"
+    ]
+  },
+  {
+    "id": "tf-cl-108",
+    "name": "TEFFACH Frostclaw — Forest Green Claw & Grey",
+    "slug": "teffach-frostclaw-forest-green-claw-grey",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 40000,
+    "currency": "NGN",
+    "description": "A fleece-lined tracksuit: a forest green pullover hoodie and heather grey wide-leg sweatpants, both marked with a gold claw graphic and the TEFFACH crown. Warm, wide, and unmistakable. Wash cold and lay flat to dry. Wear Your Identity.",
+    "shortDescription": "Forest green claw hoodie with heather grey claw sweatpants.",
+    "images": [
+      "assets/images/products/teffach-frostclaw-forest-green-claw-grey.webp"
+    ],
+    "colors": [
+      {
+        "name": "Forest Green",
+        "value": "#0e3d2c"
+      },
+      {
+        "name": "Grey",
+        "value": "#d5d5d5"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "frostclaw",
+      "tracksuit",
+      "fleece",
+      "claw",
+      "hoodie",
+      "set",
+      "clothing"
+    ]
+  },
+  {
+    "id": "tf-cl-109",
+    "name": "TEFFACH Frostclaw — Emerald & Black",
+    "slug": "teffach-frostclaw-emerald-black",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 40000,
+    "currency": "NGN",
+    "description": "A fleece tracksuit: an emerald crewneck sweatshirt with black wide-leg sweatpants. The TEFFACH crown and name are embroidered in white on the chest and the thigh. A clean set with an easy fit. Wash cold and lay flat to dry. Wear Your Identity.",
+    "shortDescription": "Emerald crewneck with black wide-leg sweatpants.",
+    "images": [
+      "assets/images/products/teffach-frostclaw-emerald-black.webp"
+    ],
+    "colors": [
+      {
+        "name": "Emerald",
+        "value": "#12a35a"
+      },
+      {
+        "name": "Black",
+        "value": "#111111"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "frostclaw",
+      "tracksuit",
+      "fleece",
+      "crewneck",
+      "emerald",
+      "set",
+      "clothing"
+    ]
+  },
+  {
+    "id": "tf-cl-110",
+    "name": "TEFFACH Frostclaw — Forest Green & Grey",
+    "slug": "teffach-frostclaw-forest-green-grey",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 40000,
+    "currency": "NGN",
+    "description": "A fleece-lined tracksuit: a forest green pullover hoodie and heather grey wide-leg sweatpants, each marked with a clean white TEFFACH wordmark. Quiet, warm, and cut to move. Wash cold and lay flat to dry. Wear Your Identity.",
+    "shortDescription": "Forest green hoodie with heather grey wordmark sweatpants.",
+    "images": [
+      "assets/images/products/teffach-frostclaw-forest-green-grey.webp"
+    ],
+    "colors": [
+      {
+        "name": "Forest Green",
+        "value": "#0e3d2c"
+      },
+      {
+        "name": "Grey",
+        "value": "#d5d5d5"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "frostclaw",
+      "tracksuit",
+      "fleece",
+      "hoodie",
+      "wordmark",
+      "set",
+      "clothing"
+    ]
   }
 ];
