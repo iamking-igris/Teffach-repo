@@ -107,7 +107,10 @@ for (const pr of products) {
   };
   let html = applyHead(template, meta);
   html = html.replace(/<meta name="robots"[^>]*>\s*/g, "");
-  html = html.replace("<head>", `<head>\n  <base href="../../">`);
+  // Root-absolute base so CSS, JS and links resolve on /products/<slug> and
+  // /products/<slug>/ alike. A relative ../../ base shifts when the slash is missing.
+  html = html.replace(/<base\s+href="[^"]*"\s*\/?>/i, '<base href="/">');
+  if (!/<base\s/i.test(html)) html = html.replace("<head>", `<head>\n  <base href="/">`);
   html = html.replace('<body data-page="product"', `<body data-page="product" data-product-slug="${esc(pr.slug)}"`);
   html = html.replace(/href="#([^"]*)"/g, `href="${rel}#$1"`);
   write(`${rel}index.html`, html);
