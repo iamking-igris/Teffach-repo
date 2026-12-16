@@ -331,5 +331,218 @@ window.TEFFACH.productData = [
       "accessories",
       "black"
     ]
+  },
+  {
+    "id": "tf-ap-101",
+    "name": "TEFFACH Anchor Pants — Black",
+    "slug": "teffach-anchor-pants-black",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 50000,
+    "currency": "NGN",
+    "description": "Relaxed black anchor pants with a clean tapered fit, elastic waist and the TEFFACH name embroidered in gold at the ankle. Quiet confidence from the waist down. Wear Your Identity.",
+    "shortDescription": "Black relaxed pants with gold TEFFACH ankle embroidery.",
+    "images": [
+      "assets/images/products/teffach-anchor-pants-black.webp"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "value": "#111111"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": true,
+    "tags": [
+      "pants",
+      "anchor",
+      "black",
+      "clothing",
+      "logo"
+    ]
+  },
+  {
+    "id": "tf-ap-102",
+    "name": "TEFFACH Anchor Pants — Grey",
+    "slug": "teffach-anchor-pants-grey",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 50000,
+    "currency": "NGN",
+    "description": "Light grey anchor pants with a soft brushed finish, elastic waist and the TEFFACH crown TF monogram embroidered on the thigh. Clean, comfortable and unmistakably TEFFACH.",
+    "shortDescription": "Light grey pants with the TEFFACH crown logo on the thigh.",
+    "images": [
+      "assets/images/products/teffach-anchor-pants-grey.webp"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "value": "#d9d9d9"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": true,
+    "tags": [
+      "pants",
+      "anchor",
+      "grey",
+      "clothing",
+      "logo"
+    ]
+  },
+  {
+    "id": "tf-ap-103",
+    "name": "TEFFACH Anchor Pants — White",
+    "slug": "teffach-anchor-pants-white",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 50000,
+    "currency": "NGN",
+    "description": "Crisp white anchor pants with a relaxed silhouette and the TEFFACH crown TF monogram on the thigh. A clean base piece that carries your identity.",
+    "shortDescription": "White relaxed pants with the TEFFACH crown logo.",
+    "images": [
+      "assets/images/products/teffach-anchor-pants-white.webp"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "value": "#f6f4ef"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "pants",
+      "anchor",
+      "white",
+      "clothing",
+      "logo"
+    ]
+  },
+  {
+    "id": "tf-ap-104",
+    "name": "TEFFACH Anchor Pants — Navy",
+    "slug": "teffach-anchor-pants-navy",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 50000,
+    "currency": "NGN",
+    "description": "Deep navy anchor pants with a soft hand-feel, elastic waist and the TEFFACH crown TF monogram embroidered on the thigh. A refined everyday option.",
+    "shortDescription": "Navy pants with the TEFFACH crown logo on the thigh.",
+    "images": [
+      "assets/images/products/teffach-anchor-pants-navy.webp"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "value": "#1a2a4a"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "pants",
+      "anchor",
+      "navy",
+      "clothing",
+      "logo"
+    ]
+  },
+  {
+    "id": "tf-sw-101",
+    "name": "TEFFACH Crown Sweatshirt — Mustard",
+    "slug": "teffach-crown-sweatshirt-mustard",
+    "category": "clothing",
+    "categoryLabel": "Essentials",
+    "price": 15000,
+    "currency": "NGN",
+    "description": "A mustard crewneck sweatshirt with the TEFFACH crown TF monogram and name embroidered in gold on the chest. Soft, structured and made to be worn every day. Wear Your Identity.",
+    "shortDescription": "Mustard crewneck with gold TEFFACH crown embroidery.",
+    "images": [
+      "assets/images/products/teffach-crown-sweatshirt-mustard.webp"
+    ],
+    "colors": [
+      {
+        "name": "Mustard",
+        "value": "#c67c3a"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": true,
+    "tags": [
+      "sweatshirt",
+      "crewneck",
+      "mustard",
+      "clothing",
+      "logo"
+    ]
+  },
+  {
+    "id": "tf-hw-101",
+    "name": "TEFFACH Headwarmer — Black",
+    "slug": "teffach-headwarmer-black",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "price": 5000,
+    "currency": "NGN",
+    "description": "A black ribbed headwarmer with the TEFFACH crown TF monogram and name embroidered in gold on the cuff. Warm, clean and unmistakably TEFFACH.",
+    "shortDescription": "Black ribbed beanie with gold TEFFACH crown embroidery.",
+    "images": [
+      "assets/images/products/teffach-headwarmer-black.webp"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "value": "#111111"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [
+      "beanie",
+      "headwarmer",
+      "accessories",
+      "black",
+      "logo"
+    ]
   }
 ];
