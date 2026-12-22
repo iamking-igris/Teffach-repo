@@ -74,10 +74,11 @@ const Navigation = {
 
   setActiveLink() {
     const current = window.location.pathname.split("/").pop() || "index.html";
+    const currentFile = current.endsWith(".html") ? current : `${current || "index"}.html`;
     document.querySelectorAll(".nav-link, .nav-mobile-link").forEach((link) => {
       const href = link.getAttribute("href") || "";
       const target = href.split("#")[0];
-      link.classList.toggle("active", target === current || (current === "" && target === "index.html"));
+      link.classList.toggle("active", target === current || target === currentFile || (current === "" && target === "index.html"));
     });
   }
 };

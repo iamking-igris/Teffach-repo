@@ -68,6 +68,7 @@ window.TEFFACH.config = {
     { label: "Shop", href: "shop.html" },
     { label: "Collections", href: "shop.html#collections" },
     { label: "Our Story", href: "about.html" },
+    { label: "Founders", href: "founders.html" },
     { label: "Contact", href: "contact.html" }
   ],
 

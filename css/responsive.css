@@ -5,6 +5,7 @@
 
 @media (max-width: 1180px) {
   .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .founders-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .philosophy-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .social-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -18,6 +19,7 @@
   .header-actions { justify-self: end; }
   .logo-text { display: none; }
   .hero-grid, .intro-grid, .campaign-grid, .story-grid, .contact-grid, .cart-layout, .checkout-layout, .faq-grid { grid-template-columns: 1fr; }
+  .founders-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero { min-height: auto; }
   .hero-grid { min-height: auto; padding-top: 2.5rem; }
   .hero-media { height: auto; min-height: 540px; margin-inline: -4px; }
@@ -39,7 +41,7 @@
   body { font-size: 14px; }
   h1 { font-size: clamp(3.4rem, 18vw, 6.4rem); }
   h2 { font-size: clamp(2.4rem, 12vw, 4.2rem); }
-  .page-hero { padding-top: 3rem; }
+  .page-hero { padding-top: calc(var(--header-height) + 2.2rem); }
   .hero-meta { flex-wrap: wrap; }
   .hero-media { min-height: 470px; }
   .hero-main-image { inset: 0 0 24% 0; }
@@ -49,6 +51,7 @@
   .product-info { padding-top: .75rem; }
   .product-name { font-size: .84rem; }
   .values-grid, .quality-grid { grid-template-columns: 1fr; }
+  .founders-grid { grid-template-columns: 1fr; }
   .philosophy-grid { grid-template-columns: 1fr; }
   .social-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .form-grid, .newsletter-form { grid-template-columns: 1fr; }

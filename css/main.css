@@ -176,7 +176,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--bronze); box-sha
 .page-shell { padding-top: var(--header-height); }
 .page-hero {
   position: relative;
-  padding: clamp(4rem, 8vw, 7.5rem) 0 clamp(3rem, 6vw, 5rem);
+  padding: calc(var(--header-height) + clamp(2.4rem, 6vw, 5.2rem)) 0 clamp(3rem, 6vw, 5rem);
   border-bottom: 1px solid var(--line);
   overflow: hidden;
 }
