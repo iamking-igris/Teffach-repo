@@ -5,6 +5,8 @@
     { "source": "/shop/", "destination": "/shop.html" },
     { "source": "/about", "destination": "/about.html" },
     { "source": "/about/", "destination": "/about.html" },
+    { "source": "/founders", "destination": "/founders.html" },
+    { "source": "/founders/", "destination": "/founders.html" },
     { "source": "/contact", "destination": "/contact.html" },
     { "source": "/contact/", "destination": "/contact.html" },
     { "source": "/faq", "destination": "/faq.html" },

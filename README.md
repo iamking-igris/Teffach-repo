@@ -20,6 +20,7 @@ teffach/
 ├── product.html        # Product detail (query: ?id=)
 ├── cart.html           # Shopping bag
 ├── about.html          # Brand story
+├── founders.html       # Board of Founders
 ├── contact.html        # Contact & enquiry form
 ├── faq.html            # FAQ accordion
 ├── css/
@@ -33,7 +34,7 @@ teffach/
 │   ├── navigation.js
 │   ├── interactions.js
 │   └── app.js          # Page initialisers
-└── assets/             # Images, logos (add real assets here)
+└── assets/             # Images, logos, founder portraits
 ```
 
 ## Configuration Placeholders

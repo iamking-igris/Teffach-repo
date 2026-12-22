@@ -34,6 +34,7 @@ const PAGES = [
   { file: "index.html", path: "", title: "TEFFACH Fashion | Official Website", desc: HOME_DESC, home: true },
   { file: "shop.html", path: "shop.html", title: "Shop Fashion & Accessories | TEFFACH", desc: "Explore TEFFACH's fashion collections, including distinctive neckties, socks, clothing and accessories." },
   { file: "about.html", path: "about.html", title: "About TEFFACH | Our Fashion Brand & Story", desc: "Discover the story of TEFFACH, a contemporary fashion brand built around individuality, creativity and personal style. Wear Your Identity." },
+  { file: "founders.html", path: "founders.html", title: "Board of Founders | TEFFACH", desc: "Meet the TEFFACH Board of Founders: Akwe Christopher, Favour, Angel and Temiloluwa Omobomi." },
   { file: "contact.html", path: "contact.html", title: "Contact TEFFACH Fashion | Official Enquiries", desc: "Contact TEFFACH Fashion through WhatsApp, social channels or the customer enquiry form." },
   { file: "faq.html", path: "faq.html", title: "Frequently Asked Questions | TEFFACH", desc: "Answers to common questions about TEFFACH orders, payment, delivery, returns and product availability." },
   { file: "cart.html", title: "Shopping Bag | TEFFACH", desc: "Review your TEFFACH shopping bag.", index: false },
